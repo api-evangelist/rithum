@@ -1,4 +1,4 @@
-# Rithum (rithum)
+# Rithum
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,74 +66,182 @@
 
 Rithum is a commerce operations platform providing dropship, marketplace, and supply chain integration solutions for retailers, brands, and suppliers. Formerly known as CommerceHub and ChannelAdvisor, Rithum connects brands and retailers to manage product listings, inventory, order workflows, and performance across ecommerce channels. The platform powers the Dsco API for dropship and marketplace integrations. In 2025, Rithum launched RithumIQ, an AI engine for automated commerce recommendations and operational insights.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/apis.yml)
+**Areas:** Commerce · Dropship · Marketplace · E-Commerce · Supply Chain · Retail
 
-## Scope
+## Rithum on APIs.io
 
-- **Type:** Index
+Everything profiled for Rithum is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rithum/](https://apis.io/providers/rithum/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (8)
 
-- Commerce
-- Dropship
-- Marketplace
-- Ecommerce
-- Supply Chain
-- Retail
+- [Rithum Authentication API](https://apis.io/apis/rithum/rithum-authentication-api/) — OAuth2 token management
+- [Rithum Catalog API](https://apis.io/apis/rithum/rithum-catalog-api/) — Product catalog synchronization
+- [Rithum Inventory API](https://apis.io/apis/rithum/rithum-inventory-api/) — Inventory level management
+- [Rithum Invoices API](https://apis.io/apis/rithum/rithum-invoices-api/) — Invoice processing
+- [Rithum Orders API](https://apis.io/apis/rithum/rithum-orders-api/) — Retailer and supplier order operations
+- [Rithum Returns API](https://apis.io/apis/rithum/rithum-returns-api/) — Return and refund management
+- [Rithum Shipments API](https://apis.io/apis/rithum/rithum-shipments-api/) — Shipment creation and tracking
+- [Rithum Streams API](https://apis.io/apis/rithum/rithum-streams-api/) — Event stream management for real-time data
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-12
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Dsco Platform API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-The Dsco Platform API v3 provides dropship and marketplace commerce integration for retailers and suppliers. It supports order management, catalog synchronization, inventory updates, shipment tracking, returns processing, and invoice workflows via streaming and batch endpoints. Authentication uses OAuth2 bearer tokens obtained from the token endpoint.
+- [Rithum Agentic Access](https://apis.io/agentic-access/rithum/rithum-agentic-access/)
 
-- **Human URL:** [https://api.dsco.io/](https://api.dsco.io/)
-- **Base URL:** `https://api.dsco.io/api/v3`
+#### JSON Schema (2)
 
-#### Tags
+The data models the API reads and writes.
 
-- Commerce
-- Dropship
-- Marketplace
-- Orders
-- Catalog
-- Inventory
+- [Dsco Catalog Item](https://apis.io/schemas/rithum/dsco-catalog-item/)
+- [Dsco Order](https://apis.io/schemas/rithum/dsco-order/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://api.dsco.io/doc/v3/reference/)
-- [Guide](https://api.dsco.io/doc/v3/guides/standard-api-guide.html)
-- [Guide](https://api.dsco.io/doc/v3/guides/dropship-api-guide.html)
-- [Guide](https://api.dsco.io/doc/v3/guides/marketplace-api-guide.html)
-- [Getting Started](https://knowledge.rithum.com/s/article/Getting-started-with-the-Rithum-V3-API)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/openapi/dsco-platform-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Spectral Rules](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/rules/dsco-platform-rules.yml)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/json-schema/dsco-order-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/json-schema/dsco-catalog-item-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Postman Collection](collections/dsco-platform.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/dsco-platform.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [Dsco Order Structure](https://apis.io/json-structure/rithum/dsco-order-structure/)
 
-- [LinkedIn](https://www.linkedin.com/company/rithumcommerce)
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Rithum Context](https://apis.io/jsonld/rithum/rithum-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Rithum / Dsco Commerce Vocabulary](https://apis.io/vocabularies/rithum/rithum-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Dsco Supplier Create Shipment Example](https://apis.io/examples/rithum/dsco-supplier-create-shipment-example/)
+- [Dsco Supplier List Orders Example](https://apis.io/examples/rithum/dsco-supplier-list-orders-example/)
+
+#### Collections (17)
+
+Postman and Open Collection request collections.
+
+- [Dsco Platform API](https://apis.io/collections/rithum/open-dsco-platform/)
+- [Dsco Platform Authentication API](https://apis.io/collections/rithum/open-rithum-authentication-api/)
+- [Dsco Platform Authentication Catalog API](https://apis.io/collections/rithum/open-rithum-catalog-api/)
+- [Dsco Platform Authentication Inventory API](https://apis.io/collections/rithum/open-rithum-inventory-api/)
+- [Dsco Platform Authentication Invoices API](https://apis.io/collections/rithum/open-rithum-invoices-api/)
+- [Dsco Platform Authentication Orders API](https://apis.io/collections/rithum/open-rithum-orders-api/)
+- [Dsco Platform Authentication Returns API](https://apis.io/collections/rithum/open-rithum-returns-api/)
+- [Dsco Platform Authentication Shipments API](https://apis.io/collections/rithum/open-rithum-shipments-api/)
+- [Dsco Platform Authentication Streams API](https://apis.io/collections/rithum/open-rithum-streams-api/)
+- [Dsco Platform Authentication API](https://apis.io/collections/rithum/postman-rithum-authentication-api/)
+- [Dsco Platform Authentication Catalog API](https://apis.io/collections/rithum/postman-rithum-catalog-api/)
+- [Dsco Platform Authentication Inventory API](https://apis.io/collections/rithum/postman-rithum-inventory-api/)
+- [Dsco Platform Authentication Invoices API](https://apis.io/collections/rithum/postman-rithum-invoices-api/)
+- [Dsco Platform Authentication Orders API](https://apis.io/collections/rithum/postman-rithum-orders-api/)
+- [Dsco Platform Authentication Returns API](https://apis.io/collections/rithum/postman-rithum-returns-api/)
+- [Dsco Platform Authentication Shipments API](https://apis.io/collections/rithum/postman-rithum-shipments-api/)
+- [Dsco Platform Authentication Streams API](https://apis.io/collections/rithum/postman-rithum-streams-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Rithum — dsco platform rules](https://apis.io/rules/rithum/dsco-platform-rules/)
+- [Rithum — jsonschema rules](https://apis.io/rules/rithum/rithum-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Rithum Authentication](https://apis.io/security/rithum/rithum-authentication/)
+- [Rithum Domain Security](https://apis.io/security/rithum/rithum-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Rithum Plans Pricing](https://apis.io/plans/rithum/rithum-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Rithum Rate Limits](https://apis.io/rate-limits/rithum/rithum-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Rithum Finops](https://apis.io/finops/rithum/rithum-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.rithum.com)
 - [Documentation](https://api.dsco.io/doc/v3/reference/)
 - [Support](https://knowledge.rithum.com)
 - [Blog](https://www.rithum.com/blog/)
-- [Privacy Policy](https://www.rithum.com/privacy-policy/)
-- [Terms of Service](https://www.rithum.com/terms-of-service/)
-- [Status Page](https://status.rithum.com)
-- [Git Hub](https://github.com/rithum)
-- [J S O N L D Context](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/json-ld/rithum-context.jsonld)
-- [Vocabulary](https://raw.githubusercontent.com/api-evangelist/rithum/refs/heads/main/vocabulary/rithum-vocabulary.yml)
-- [Integrations](https://www.rithum.com/partners/)
+- [Terms of service](https://www.rithum.com/terms-of-service/)
+- [Privacy policy](https://www.rithum.com/privacy-policy/)
+- [Status](https://status.rithum.com)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 62.2 |
+| Contract governance | 27.3 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 41.7 |
+| Access clarity | 18.4 |
+
+**Agent readiness 20.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rithum/](https://apis.io/providers/rithum/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rithum: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rithum/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
