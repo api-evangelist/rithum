@@ -66,7 +66,7 @@
 
 Rithum is a commerce operations platform providing dropship, marketplace, and supply chain integration solutions for retailers, brands, and suppliers. Formerly known as CommerceHub and ChannelAdvisor, Rithum connects brands and retailers to manage product listings, inventory, order workflows, and performance across ecommerce channels. The platform powers the Dsco API for dropship and marketplace integrations. In 2025, Rithum launched RithumIQ, an AI engine for automated commerce recommendations and operational insights.
 
-**Areas:** Commerce · Dropship · Marketplace · E-Commerce · Supply Chain · Retail
+**Areas:** Commerce · Dropship · Marketplace · E-Commerce · Supply Chain · Retail · B2B · Platform
 
 ## Rithum on APIs.io
 
@@ -147,12 +147,13 @@ Postman and Open Collection request collections.
 - [Dsco Platform Authentication Shipments API](https://apis.io/collections/rithum/postman-rithum-shipments-api/)
 - [Dsco Platform Authentication Streams API](https://apis.io/collections/rithum/postman-rithum-streams-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Rithum — dsco platform rules](https://apis.io/rules/rithum/dsco-platform-rules/)
 - [Rithum — jsonschema rules](https://apis.io/rules/rithum/rithum-jsonschema-spectral-rules/)
+- [Rithum API Rules](https://apis.io/rules/rithum/rithum-rules/)
 
 #### Security (2)
 
@@ -185,26 +186,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rithum.com)
 - [Documentation](https://api.dsco.io/doc/v3/reference/)
+- [Getting started](https://api.dsco.io/doc/v3/reference/#section/Getting-Started)
+- [Pricing](https://www.rithum.com/blog/pricing-best-practices-on-e-commerce-marketplaces/)
 - [Support](https://knowledge.rithum.com)
 - [Blog](https://www.rithum.com/blog/)
-- [Terms of service](https://www.rithum.com/terms-of-service/)
+- [Terms of service](https://www.rithum.com/terms-of-use/)
 - [Privacy policy](https://www.rithum.com/privacy-policy/)
 - [Status](https://status.rithum.com)
 
 ## API Evangelist rating
 
-**Kin Score 40.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 62.2 |
+| Contract quality | 68.1 |
 | Contract governance | 27.3 |
-| Operational transparency | 21.1 |
-| Developer ergonomics | 41.7 |
-| Access clarity | 18.4 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 51.2 |
+| Access clarity | 19.1 |
 
-**Agent readiness 20.6** — agent-aware
+**Agent readiness 22.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -215,7 +218,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -229,8 +232,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rithum/](https://apis.io/providers/rithum/).
 
