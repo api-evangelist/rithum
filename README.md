@@ -186,7 +186,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rithum.com)
 - [Documentation](https://api.dsco.io/doc/v3/reference/)
-- [Getting started](https://api.dsco.io/doc/v3/reference/#section/Getting-Started)
 - [Pricing](https://www.rithum.com/blog/pricing-best-practices-on-e-commerce-marketplaces/)
 - [Support](https://knowledge.rithum.com)
 - [Blog](https://www.rithum.com/blog/)
